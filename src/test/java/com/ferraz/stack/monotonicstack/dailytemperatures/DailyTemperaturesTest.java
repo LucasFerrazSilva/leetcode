@@ -30,4 +30,11 @@ public class DailyTemperaturesTest {
         assertThat(answer).isEqualTo(new int[]{1,1,0});
     }
 
+    @Test
+    public void case4() {
+        int[] input = new int[]{89,62,70,58,47,47,46,76,100,70};
+        int[] answer = problem.execute(input);
+        assertThat(answer).isEqualTo(new int[]{8,1,5,4,3,2,1,1,0,0});
+    }
+
 }
